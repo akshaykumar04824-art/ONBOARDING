@@ -1,0 +1,6 @@
+{
+  "name": "DATA — Rider Onboarding & Management System",
+  "description": "Multi-manager Rider Onboarding, KYC Document Verification, Client Management, Attendance, and Live Google Maps Tracking across India.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
